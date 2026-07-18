@@ -1,0 +1,25 @@
+==================================================
+        🌐 Web Title Scraper Results
+==================================================
+  Total websites scraped: 5
+==================================================
+
+  🌐 URL   : https://www.netflix.com
+  📌 Title : Netflix India – Watch Shows Online, Watch Movies Online
+--------------------------------------------------
+  🌐 URL   : https://www.python.org
+  📌 Title : Welcome to Python.org
+--------------------------------------------------
+  🌐 URL   : https://www.github.com
+  📌 Title : GitHub · Change is constant. GitHub keeps you ahead. · GitHub
+--------------------------------------------------
+  🌐 URL   : https://www.bbc.com
+  📌 Title : BBC Home - Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio
+--------------------------------------------------
+  🌐 URL   : https://www.isro.gov.in
+  📌 Title : Indian Space Research Organisation
+--------------------------------------------------
+
+==================================================
+  Scraped using Python — CodeAlpha Internship
+==================================================
